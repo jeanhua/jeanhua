@@ -1,7 +1,7 @@
 ![background](./assets/background.gif)
 
 - 👋 Hi, I’m [![@jeanhua](https://img.shields.io/badge/@jeanhua-8A2BE2)](https://github.com/jeanhua)
-- 🩹 My blog [jeanhua's blog](https://www.blog.jeanhua.cn)
+- 🩹 My blog [jeanhua's blog](https://blog.jeanhua.cn)
 - 🏫 I am an undergraduate student in the Computer Science College of Sichuan University,class of 2023
 
 ## ⚡ Technologies
